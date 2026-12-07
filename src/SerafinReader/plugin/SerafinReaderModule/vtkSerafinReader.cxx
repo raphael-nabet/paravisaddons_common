@@ -244,7 +244,7 @@ void stdSerafinReader::ComputeVarInfo(int BuildVectors)
   else
     ncomp = 2;
 
-  for( int i; i < this->metadata->VarNumber ; i++) {
+  for( int i = 0; i < this->metadata->VarNumber ; i++) {
     // Only converting to vector if asked for
     if(! BuildVectors){
       metadata->nVarList[i].ncomp = 0;
