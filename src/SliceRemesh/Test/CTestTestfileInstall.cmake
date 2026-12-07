@@ -17,15 +17,15 @@
 # See http://www.salome-platform.org/ or email : webmaster.salome@opencascade.com
 #
 
-SET(TEST_NAMES
+SET(TEST_NAMES_MG
 testSliceRemesh0
 )
 
-FOREACH(tfile ${TEST_NAMES})
+FOREACH(tfile ${TEST_NAMES_MG})
   SET(TEST_NAME ${COMPONENT_NAME}_${tfile})
   ADD_TEST(${TEST_NAME} python ${tfile}.py)
   SET_TESTS_PROPERTIES(${TEST_NAME} PROPERTIES
-    LABELS "${COMPONENT_NAME}"
+      LABELS "${COMPONENT_NAME};MG"
     TIMEOUT ${TIMEOUT}
     )
 ENDFOREACH()

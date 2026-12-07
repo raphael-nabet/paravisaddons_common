@@ -124,7 +124,7 @@ int64_t FFileReader :: s_readFloat32Array(double* arr, const int size)
   float *tmp = new float[size];
   FileStream->read ((char*)(tmp), sizeof(float)*size);
   Swap32Array (size, (char*)(tmp));
-  for(int i; i<size; i++) arr[i] = (double) tmp[i];
+  for(int i = 0; i<size; i++) arr[i] = (double) tmp[i];
   return FileStream->tellg();
 };
 
@@ -133,7 +133,7 @@ int64_t FFileReader :: ns_readFloat32Array(double* arr, const int size)
 {
   float *tmp = new float[size];
   FileStream->read ((char*)(tmp), sizeof(float)*size);
-  for(int i; i<size; i++) arr[i] = (double) tmp[i];
+  for(int i = 0; i<size; i++) arr[i] = (double) tmp[i];
   return FileStream->tellg();
 };
 // generic single entry read functions
